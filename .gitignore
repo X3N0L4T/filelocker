@@ -1,0 +1,5 @@
+credentials.txt
+file_locker_log.txt
+vault/
+*.boomPKG
+.idea/
